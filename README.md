@@ -1,143 +1,213 @@
 <!-- =================== HEADER =================== -->
+
 <h1 align="center">
   Hi 👋, I'm <span style="color:#00C2FF;">Samarth Pawar</span>
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=750&lines=Full-Stack+Developer+from+India;MERN+Stack+%7C+GSAP+%7C+Framer+Motion;Motion-First+UI+%7C+ScrollTrigger;State+Management+with+Zustand+%26+Redux;Building+Smooth+End-to-End+Web+Apps" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=850&lines=Full-Stack+Software+Engineer+from+India;React+%7C+TypeScript+%7C+Node.js+%7C+Elysia.js;Building+Scalable+MERN+Applications;GSAP+%7C+Framer+Motion+%7C+Modern+UI;Redis+%7C+BullMQ+%7C+Prisma+ORM;Docker+%7C+Nginx+%7C+System+Design" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-- 🔭 Working on **interactive full-stack web applications with smooth animations**
-- 🌱 Learning **Advanced DSA, GSAP (ScrollTrigger), Framer Motion, MERN Stack**
-- 👯 Open to collaborating on **Full-Stack MERN projects**
-- 🤝 Exploring **scalable backend architecture, system design & efficient data fetching**
-- 💬 Ask me about **JavaScript, React, GSAP, Framer Motion, Zustand, Node.js**
-- ⚡ Fun fact: *I enjoy building complete products more than just watching tutorials*
+- 🔭 Building **modern full-stack web applications**
+- 🌱 Learning **Advanced DSA, System Design & Scalable Backend Architecture**
+- 💻 Passionate about **React, TypeScript, Node.js & Elysia.js**
+- 🚀 Interested in **performance optimization, animations & clean UI**
+- ⚙️ Exploring **Redis, BullMQ, Docker & production deployments**
+- 💬 Ask me about **React, JavaScript, TypeScript, Node.js, Express, Elysia.js**
+- ⚡ Fun Fact: *I enjoy building complete products more than just watching tutorials.*
 
 ---
 
-## 🔗 Connect With Me
+# 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/samarth-pawar-460a762a9" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-  </a>
 
-  <a href="https://www.leetcode.com/samarth104" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" height="40"/>
-  </a>
+<a href="https://linkedin.com/in/samarth-pawar-460a762a9">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+</a>
 
-  <a href="mailto:samarthbhagwanpawar098@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
-  </a>
-</p>
+<a href="mailto:samarthbhagwanpawar098@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+</a>
 
----
-
-## 🌐 Visit My Portfolio
-
-<p>
-  <a href="https://portfolio-samarth-pawar.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-Samarth%20Pawar-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="https://www.leetcode.com/samarth104">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" height="45"/>
 </a>
 
 </p>
 
+---
 
+# 🌍 Portfolio
 
+<a href="https://portfolio-samarth-pawar.vercel.app">
+
+<img src="https://img.shields.io/badge/Visit-Portfolio-black?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+
+</a>
 
 ---
 
-## 🛠️ Tech Stack
+# 💻 Tech Stack
 
-### 🌐 Frontend
+## 🎨 Frontend
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,bootstrap,figma" />
-<img src="https://img.shields.io/badge/Puter.js-Cloud%20Browser%20Runtime-4A90E2?style=for-the-badge" />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,bootstrap,figma,vite"/>
+
 </p>
 
-### ⚙️ Backend & Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgresql" />
-</p>
-
----
-
-## 🎞️ Animation & Motion UI
+### Frontend Libraries
 
 <p>
-  <img src="https://greensock.com/favicon.ico" height="40" title="GSAP" />
-  <img src="https://img.shields.io/badge/ScrollTrigger-GSAP-88CE02?style=for-the-badge" height="40" />
-  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" height="40" />
-</p>
 
-- Advanced GSAP timelines & tweens  
-- ScrollTrigger (pin, scrub, parallax, reveal effects)  
-- **Framer Motion for component-level animations & page transitions**  
-- Motion-first UI & micro-interactions  
-- Performance-optimized animations  
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white"/>
 
----
+<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
 
-## 📦 Libraries & Frameworks
+<img src="https://img.shields.io/badge/RTK_Query-764ABC?style=for-the-badge"/>
 
-### ⚛️ React Ecosystem
-<p>
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/RTK_Query-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zustand-State_Management-443E38?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Quill-FF6F00?style=for-the-badge&logo=quill&logoColor=white" />
-  <img src="https://img.shields.io/badge/Puter.js-Browser_Cloud_Runtime-4A90E2?style=for-the-badge" />
-</p>
+<img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge"/>
 
-- **Zustand for lightweight, scalable global state management**
-- Redux Toolkit for complex application state
-- **RTK Query for efficient API calls, caching & server-state management**
-- React Hook Form for performant form handling & validation
-- **React Quill for rich text editing (blogs, notes, CMS dashboards)**
-- Controlled editor state with forms & global stores
+<img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white"/>
 
+<img src="https://img.shields.io/badge/React_Quill-FF6F00?style=for-the-badge"/>
 
+<img src="https://img.shields.io/badge/Puter.js-4A90E2?style=for-the-badge"/>
 
----
-
-### 🔐 Backend & Utility Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
 </p>
 
 ---
 
-## 🚀 Tools & Extras
+## 🎬 Animation & Motion
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,postman,blender,vite" />
+
+<img src="https://greensock.com/favicon.ico" height="40"/>
+
+<img src="https://img.shields.io/badge/ScrollTrigger-GSAP-88CE02?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
+
+</p>
+
+- GSAP Timelines
+- ScrollTrigger
+- Parallax Effects
+- Micro-interactions
+- Page Transitions
+- Motion-first UI
+
+---
+
+## ⚙️ Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+
+<img src="https://img.shields.io/badge/Elysia.js-121212?style=for-the-badge&logo=bun&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/BullMQ-EA4335?style=for-the-badge"/>
+
 </p>
 
 ---
 
-## 🚀 Projects
+## 🗄️ Databases
 
-🔗 **GitHub Repositories**  
+<p>
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis"/>
+
+<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white"/>
+
+</p>
+
+---
+
+## 🚀 DevOps
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=docker,nginx,git"/>
+
+</p>
+
+- Docker
+- Nginx
+- Reverse Proxy
+- SSL Deployment
+- Production Hosting
+
+---
+
+## 🛠 Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=postman"/>
+
+<img src="https://img.shields.io/badge/Bruno-FF6C37?style=for-the-badge"/>
+
+<img src="https://skillicons.dev/icons?i=blender"/>
+
+</p>
+
+---
+
+# 🚀 Projects
+
+### Highlights
+
+- Full-stack MERN Applications
+- JWT Authentication
+- REST APIs
+- Responsive UI
+- GSAP & Framer Motion Animations
+- Prisma ORM
+- Redis Caching
+- BullMQ Background Jobs
+- Zod Validation
+- React Hook Form
+- React Quill
+- RTK Query
+- Zustand
+- Dockerized Applications
+- Nginx Reverse Proxy
+- Production Deployment
+
+---
+
+# 📈 Currently Learning
+
+- Advanced DSA
+- System Design
+- Distributed Systems
+- Cloud Deployment
+- Performance Optimization
+
+---
+
+# 📫 GitHub
+
+### 🔗 Repositories
+
 https://github.com/brave98git?tab=repositories
-
-- Built full-stack MERN applications from scratch  
-- Implemented authentication, CRUD operations & REST APIs  
-- Designed reusable UI components with Tailwind, DaisyUI & shadcn/ui  
-- **Used React Hook Form + React Quill for scalable content creation**
-- **Used RTK Query for clean, optimized API data handling**
-- Used Zustand for minimal and maintainable global state  
-- Added Framer Motion for page transitions & UI animations  
-- Added smooth animations using GSAP & ScrollTrigger  
 
 ---
 
 <p align="center">
-  ⚡ <b>Building smooth, animated & scalable web apps — one project at a time.</b>
+
+### ⚡ Building scalable, performant & beautifully animated web applications.
+
 </p>
