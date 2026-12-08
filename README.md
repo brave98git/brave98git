@@ -25,7 +25,7 @@ Building scalable, performant and production-ready web applications using modern
 
 # Connect
 
-- **Portfolio:** https://portfolio-samarth-pawar.vercel.app
+- **Portfolio:** https://samarthpawar.com
 - **LinkedIn:** https://linkedin.com/in/samarth-pawar-460a762a9
 - **Email:** samarthbhagwanpawar098@gmail.com
 - **LeetCode:** https://leetcode.com/u/samarth104
